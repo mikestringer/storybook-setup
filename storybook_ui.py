@@ -43,7 +43,7 @@ NEOPIXEL_BRIGHTNESS = 0.2
 NEOPIXEL_ORDER = neopixel.GRBW if NEOPIXEL_AVAILABLE else None
 
 # Status Colors
-NEOPIXEL_LOADING_COLOR = (0, 255, 0, 0)   # Green - Loading/Dreaming
+NEOPIXEL_LOADING_COLOR = (0, 235, 0, 0)   # Green - Loading/Dreaming
 NEOPIXEL_SLEEP_COLOR = (0, 0, 0, 0)        # Off - Sleeping
 NEOPIXEL_WAITING_COLOR = (255, 255, 0, 0) # Yellow - Waiting for Input
 NEOPIXEL_READING_COLOR = (0, 0, 255, 0)   # Blue - Reading
